@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Иконка приложения: соломенная шляпа с красной лентой на тёмном круге. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- фон -->
+    <path android:fillColor="#1B2233"
+        android:pathData="M54,4a50,50 0,1 1,0 100a50,50 0,1 1,0 -100z"/>
+    <!-- тень под шляпой -->
+    <path android:fillColor="#111622"
+        android:pathData="M16,72a38,12 0,1 0,76 0a38,12 0,1 0,-76 0z"/>
+    <!-- поля -->
+    <path android:fillColor="#E9B949" android:strokeColor="#A8741E" android:strokeWidth="2"
+        android:pathData="M12,66a42,16 0,1 0,84 0a42,16 0,1 0,-84 0z"/>
+    <!-- плетение на полях -->
+    <path android:strokeColor="#C99532" android:strokeWidth="1.2" android:strokeLineCap="round"
+        android:pathData="M20,66a34,11 0,1 0,68 0M27,74l-3,3M40,79l-1,3M54,80v3M68,79l1,3M81,74l3,3"/>
+    <!-- внутренняя часть полей у тульи -->
+    <path android:fillColor="#D9A43A"
+        android:pathData="M28,62a26,9 0,1 0,52 0a26,9 0,1 0,-52 0z"/>
+    <!-- тулья -->
+    <path android:fillColor="#F4CC5C" android:strokeColor="#A8741E" android:strokeWidth="2"
+        android:pathData="M31,62C31,36 42,26 54,26C66,26 77,36 77,62A23,8 0,0 1,31 62z"/>
+    <!-- красная лента -->
+    <path android:fillColor="#D32F2F" android:strokeColor="#8E1B1B" android:strokeWidth="1.2"
+        android:pathData="M31.3,52.5C40,57.5 68,57.5 76.7,52.5L77,62A23,8 0,0 1,31 62z"/>
+    <!-- блик -->
+    <path android:strokeColor="#FFF3C4" android:strokeWidth="2.5" android:strokeLineCap="round"
+        android:strokeAlpha="0.8" android:fillColor="#00000000"
+        android:pathData="M40,40C42,34 46,31 51,30"/>
+</vector>
